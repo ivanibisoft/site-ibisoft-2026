@@ -49,6 +49,11 @@ import { cn } from '@/lib/utils'
 function formatValue(value: any, field: FieldConfig, record?: any): string {
   if (value === null || value === undefined || value === '') return '-'
   if (field.type === 'bool') return value ? 'Sim' : 'Não'
+  if (field.type === 'date') {
+    const s = String(value)
+    const m = s.match(/^(\d{4})-(\d{2})-(\d{2})/)
+    return m ? `${m[3]}/${m[2]}/${m[1]}` : s
+  }
   if (field.type === 'file') return value.split('/').pop() || 'Arquivo'
   if (field.type === 'relation') {
     const expanded = record?.expand?.[field.name]
