@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { COLLECTIONS } from '@/config/admin-collections'
 import { Button } from '@/components/ui/button'
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet'
-import { Menu, ExternalLink, LogOut, KeyRound, Activity } from 'lucide-react'
+import { Menu, ExternalLink, LogOut, KeyRound, Activity, HeartPulse } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { useAuth } from '@/hooks/use-auth'
 
@@ -33,6 +33,19 @@ function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
       >
         <Activity className="w-4 h-4 shrink-0 text-sky-600" />
         Audiência
+      </Link>
+
+      <Link
+        to="/admin/saude-clientes"
+        onClick={onNavigate}
+        className={cn(
+          'flex items-center gap-2 px-3 py-2 rounded-md text-sm font-medium transition-colors text-rose-700 bg-rose-50/50 hover:bg-rose-100/70',
+          location.pathname === '/admin/saude-clientes' &&
+            'bg-rose-100 text-rose-900 font-semibold',
+        )}
+      >
+        <HeartPulse className="w-4 h-4 shrink-0 text-rose-600" />
+        Saúde dos Clientes
       </Link>
       {COLLECTIONS.map((col) => {
         const Icon = col.icon

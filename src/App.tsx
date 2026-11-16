@@ -27,6 +27,7 @@ import { AdminLayout } from '@/components/admin/AdminLayout'
 import AdminLogin from '@/pages/admin/Login'
 import AdminDashboard from '@/pages/admin/Dashboard'
 import AudiencePage from '@/pages/admin/AudiencePage'
+import ClientHealthPage from '@/pages/admin/ClientHealthPage'
 import CollectionListPage from '@/pages/admin/CollectionListPage'
 import CollectionFormPage from '@/pages/admin/CollectionFormPage'
 import ChangePassword from '@/pages/admin/ChangePassword'
@@ -65,6 +66,7 @@ function AppRoutes() {
             <Route element={<AdminLayout />}>
               <Route index element={<AdminDashboard />} />
               <Route path="audiencia" element={<AudiencePage />} />
+              <Route path="saude-clientes" element={<ClientHealthPage />} />
               <Route path="alterar-senha" element={<ChangePassword />} />
               <Route path=":collection" element={<CollectionListPage />} />
               <Route path=":collection/new" element={<CollectionFormPage />} />
