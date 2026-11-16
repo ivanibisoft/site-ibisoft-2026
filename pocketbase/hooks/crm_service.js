@@ -126,4 +126,14 @@ onRecordUpdate((e) => {
   return e.next()
 }, 'crm_opportunities')
 
+routerAdd('GET', '/backend/v1/ibisoft/crm/status', (e) => {
+  return e.json(200, {
+    service: 'ibisoft-crm-service',
+    version: '1.0.1',
+    rules: ['account-score', 'opportunity-loss-reason'],
+    status: 'online',
+    timestamp: new Date().toISOString(),
+  })
+})
+
 console.log('[crm_service v1.0.1] Regras do CRM comercial carregadas.')
