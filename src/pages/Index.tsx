@@ -7,6 +7,7 @@ import { Logos } from './home/Logos'
 import { SuccessCases } from './home/SuccessCases'
 import { SocialProof } from './home/SocialProof'
 import { Segments } from './home/Segments'
+import { CfopBanner } from './home/CfopBanner'
 import { FinalCTA } from './home/FinalCTA'
 import { useAuth } from '@/hooks/use-auth'
 import { useRealtime } from '@/hooks/use-realtime'
@@ -80,6 +81,7 @@ const Index = () => {
       <Logos key={partnerLogos.length} />
       <SuccessCases />
       <SocialProof />
+      <CfopBanner />
       <FinalCTA />
     </div>
   )

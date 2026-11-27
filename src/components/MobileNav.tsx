@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { Menu, MessageCircle } from 'lucide-react'
+import { ExternalLink, Menu, MessageCircle } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { Button } from '@/components/ui/button'
 import { CtaButton } from '@/components/CtaButton'
@@ -22,7 +22,7 @@ import { getSegments, type Segment } from '@/services/segments'
 import { getModules, type Module } from '@/services/modules'
 import useRealtime from '@/hooks/use-realtime'
 import { useHasBlogPosts } from '@/hooks/use-has-blog-posts'
-import { WHATSAPP_URL } from '@/lib/constants'
+import { CFOP_URL, WHATSAPP_URL } from '@/lib/constants'
 import * as Icons from 'lucide-react'
 
 export function MobileNav() {
@@ -156,6 +156,17 @@ export function MobileNav() {
             >
               Cases
             </Link>
+
+            <a
+              href={CFOP_URL}
+              target="_blank"
+              rel="noopener"
+              onClick={handleLinkClick}
+              className="text-lg font-medium transition-colors py-2 hover:text-primary inline-flex items-center gap-1.5"
+            >
+              Consulta de CFOP
+              <ExternalLink className="h-4 w-4 text-muted-foreground" aria-hidden="true" />
+            </a>
 
             <Accordion type="single" collapsible className="w-full">
               <AccordionItem value="sobre" className="border-b-0">

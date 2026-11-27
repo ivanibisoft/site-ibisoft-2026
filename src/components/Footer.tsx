@@ -1,7 +1,7 @@
 import { Link, useLocation } from 'react-router-dom'
 import { Linkedin, MapPin, Phone, ShieldCheck, Award } from 'lucide-react'
 import ibisoftLogo from '@/assets/botao_ibisoft_2_sem_fundo-74482.png'
-import { WHATSAPP_URL } from '@/lib/constants'
+import { CFOP_URL, WHATSAPP_URL } from '@/lib/constants'
 import { CnpjLink } from '@/components/CnpjLink'
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
 import { useSiteAssets } from '@/hooks/use-site-assets'
@@ -93,6 +93,17 @@ export function Footer() {
                 >
                   Sobre ERP
                 </Link>
+              </li>
+
+              <li>
+                <a
+                  href={CFOP_URL}
+                  target="_blank"
+                  rel="noopener"
+                  className="text-sm hover:text-primary transition-colors block"
+                >
+                  Consulta de CFOP
+                </a>
               </li>
 
               {hasBlogPosts && (

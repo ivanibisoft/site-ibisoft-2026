@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /audiencia
+Disallow: /saude-clientes
+Disallow: /alterar-senha
+
+Sitemap: https://www.ibisoft.com.br/sitemap.xml

@@ -15,6 +15,7 @@ import { getSegments, type Segment } from '@/services/segments'
 import { getModules, type Module } from '@/services/modules'
 import useRealtime from '@/hooks/use-realtime'
 import { useHasBlogPosts } from '@/hooks/use-has-blog-posts'
+import { CFOP_URL } from '@/lib/constants'
 import * as Icons from 'lucide-react'
 
 export function Navigation() {
@@ -125,6 +126,14 @@ export function Navigation() {
             )}
           >
             <Link to="/sobre-erp">Sobre ERP</Link>
+          </NavigationMenuLink>
+        </NavigationMenuItem>
+
+        <NavigationMenuItem>
+          <NavigationMenuLink asChild className={cn(navigationMenuTriggerStyle())}>
+            <a href={CFOP_URL} target="_blank" rel="noopener">
+              Consulta de CFOP
+            </a>
           </NavigationMenuLink>
         </NavigationMenuItem>
 
