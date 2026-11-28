@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom'
-import { Linkedin, MapPin, Phone, ShieldCheck, Award } from 'lucide-react'
+import { Linkedin, MapPin, Phone, ShieldCheck, Award, ExternalLink } from 'lucide-react'
 import ibisoftLogo from '@/assets/botao_ibisoft_2_sem_fundo-74482.png'
 import { CFOP_URL, WHATSAPP_URL } from '@/lib/constants'
 import { CnpjLink } from '@/components/CnpjLink'
@@ -100,9 +100,10 @@ export function Footer() {
                   href={CFOP_URL}
                   target="_blank"
                   rel="noopener"
-                  className="text-sm hover:text-primary transition-colors block"
+                  className="text-sm hover:text-primary transition-colors inline-flex items-center gap-1.5"
                 >
                   Consulta de CFOP
+                  <ExternalLink className="h-3 w-3 opacity-60" aria-hidden="true" />
                 </a>
               </li>
 
@@ -118,18 +119,6 @@ export function Footer() {
                 <Link to="/contato" className="text-sm hover:text-primary transition-colors block">
                   Contato
                 </Link>
-              </li>
-
-              <li>
-                <a
-                  href={CFOP_URL}
-                  target="_blank"
-                  rel="noopener"
-                  className="text-sm hover:text-primary transition-colors inline-flex items-center gap-1.5"
-                >
-                  Consulta de CFOP
-                  <ExternalLink className="h-3 w-3 opacity-60" />
-                </a>
               </li>
             </ul>
           </div>
