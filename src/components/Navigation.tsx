@@ -75,6 +75,28 @@ export function Navigation() {
                   </ListItem>
                 )
               })}
+              <li>
+                <NavigationMenuLink asChild>
+                  <a
+                    href={CFOP_URL}
+                    target="_blank"
+                    rel="noopener"
+                    className="group block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-accent/10 hover:text-accent focus:bg-accent/10 focus:text-accent"
+                  >
+                    <div className="flex items-center gap-2">
+                      <BookOpen className="h-5 w-5 shrink-0 text-muted-foreground transition-colors group-hover:text-accent group-focus:text-accent" />
+                      <div className="text-sm font-medium leading-none">
+                        Consulta de CFOP
+                        <ExternalLink className="ml-1.5 inline h-3 w-3 align-top opacity-60" />
+                      </div>
+                    </div>
+                    <p className="mt-1.5 text-xs leading-snug text-muted-foreground ml-7">
+                      Os 619 códigos vigentes da tabela oficial, com busca e descrição. Abre em nova
+                      aba.
+                    </p>
+                  </a>
+                </NavigationMenuLink>
+              </li>
             </ul>
           </NavigationMenuContent>
         </NavigationMenuItem>

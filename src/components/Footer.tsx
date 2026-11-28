@@ -119,6 +119,18 @@ export function Footer() {
                   Contato
                 </Link>
               </li>
+
+              <li>
+                <a
+                  href={CFOP_URL}
+                  target="_blank"
+                  rel="noopener"
+                  className="text-sm hover:text-primary transition-colors inline-flex items-center gap-1.5"
+                >
+                  Consulta de CFOP
+                  <ExternalLink className="h-3 w-3 opacity-60" />
+                </a>
+              </li>
             </ul>
           </div>
 

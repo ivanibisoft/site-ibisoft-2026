@@ -16,7 +16,6 @@ import Duns from './pages/Duns'
 import Inpi from './pages/Inpi'
 import Cnpj from './pages/Cnpj'
 import PoliticaPrivacidade from './pages/PoliticaPrivacidade'
-import ConsultaCfop from './pages/ConsultaCfop'
 import NotFound from './pages/NotFound'
 import { ScrollToTop } from './components/ScrollToTop'
 import { SiteAssetsProvider } from '@/hooks/use-site-assets'
@@ -58,7 +57,6 @@ function AppRoutes() {
             <Route path="/duns" element={<Duns />} />
             <Route path="/inpi" element={<Inpi />} />
             <Route path="/cnpj" element={<Cnpj />} />
-            <Route path="/consulta-cfop" element={<ConsultaCfop />} />
             <Route path="/privacidade" element={<PoliticaPrivacidade />} />
             <Route path="/politica-de-privacidade" element={<PoliticaPrivacidade />} />
           </Route>

@@ -114,6 +114,17 @@ export function MobileNav() {
                         </Link>
                       )
                     })}
+                    <a
+                      href={CFOP_URL}
+                      target="_blank"
+                      rel="noopener"
+                      onClick={handleLinkClick}
+                      className="text-base text-muted-foreground hover:text-primary transition-colors flex items-center gap-2"
+                    >
+                      <BookOpen className="h-4 w-4" />
+                      Consulta de CFOP
+                      <ExternalLink className="h-3.5 w-3.5 opacity-60" />
+                    </a>
                   </div>
                 </AccordionContent>
               </AccordionItem>

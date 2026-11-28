@@ -1,9 +1,9 @@
 export const WHATSAPP_URL =
   'https://wa.me/5541991166264?text=Olá%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20ERP%20da%20ibisoft.'
 
-/** Consulta de CFOP — site estático publicado no subdomínio (619 códigos + app offline) */
-export const CFOP_URL = 'https://cfop.ibisoft.com.br/'
-export const CFOP_APP_URL = 'https://cfop.ibisoft.com.br/app/'
+/** Consulta de CFOP — site estático publicado em consultas.ibisoft.com.br/cfop/ (619 códigos + app offline) */
+export const CFOP_URL = 'https://consultas.ibisoft.com.br/cfop/'
+export const CFOP_APP_URL = 'https://consultas.ibisoft.com.br/cfop/app/'
 
 export const CNPJ_NUMBER = '78.761.285/0001-70'
 export const COMPANY_RAZAO_SOCIAL = 'IBISOFT - TECNOLOGIA DA INFORMAÇÃO LTDA'
