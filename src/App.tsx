@@ -32,9 +32,11 @@ import CollectionListPage from '@/pages/admin/CollectionListPage'
 import CollectionFormPage from '@/pages/admin/CollectionFormPage'
 import ChangePassword from '@/pages/admin/ChangePassword'
 import { useAudienceTracker } from '@/hooks/use-audience-tracker'
+import { useCanonicalUrl } from '@/hooks/use-canonical-url'
 
 function AppRoutes() {
   useAudienceTracker()
+  useCanonicalUrl()
 
   return (
     <>
