@@ -1,7 +1,7 @@
 import { Link, useLocation } from 'react-router-dom'
 import { Linkedin, MapPin, Phone, ShieldCheck, Award, ExternalLink } from 'lucide-react'
 import ibisoftLogo from '@/assets/botao_ibisoft_2_sem_fundo-74482.png'
-import { CFOP_URL, WHATSAPP_URL } from '@/lib/constants'
+import { CONSULTAS_URL, WHATSAPP_URL } from '@/lib/constants'
 import { CnpjLink } from '@/components/CnpjLink'
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
 import { useSiteAssets } from '@/hooks/use-site-assets'
@@ -97,12 +97,12 @@ export function Footer() {
 
               <li>
                 <a
-                  href={CFOP_URL}
+                  href={CONSULTAS_URL}
                   target="_blank"
                   rel="noopener"
                   className="text-sm hover:text-primary transition-colors inline-flex items-center gap-1.5"
                 >
-                  Consulta de CFOP
+                  Consultas
                   <ExternalLink className="h-3 w-3 opacity-60" aria-hidden="true" />
                 </a>
               </li>

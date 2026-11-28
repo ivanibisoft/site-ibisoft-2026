@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { BookOpen, ExternalLink, Menu, MessageCircle } from 'lucide-react'
+import { ExternalLink, Menu, MessageCircle } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { Button } from '@/components/ui/button'
 import { CtaButton } from '@/components/CtaButton'
@@ -22,7 +22,7 @@ import { getSegments, type Segment } from '@/services/segments'
 import { getModules, type Module } from '@/services/modules'
 import useRealtime from '@/hooks/use-realtime'
 import { useHasBlogPosts } from '@/hooks/use-has-blog-posts'
-import { CFOP_URL, WHATSAPP_URL } from '@/lib/constants'
+import { CONSULTAS_URL, WHATSAPP_URL } from '@/lib/constants'
 import * as Icons from 'lucide-react'
 
 export function MobileNav() {
@@ -114,17 +114,6 @@ export function MobileNav() {
                         </Link>
                       )
                     })}
-                    <a
-                      href={CFOP_URL}
-                      target="_blank"
-                      rel="noopener"
-                      onClick={handleLinkClick}
-                      className="text-base text-muted-foreground hover:text-primary transition-colors flex items-center gap-2"
-                    >
-                      <BookOpen className="h-4 w-4" />
-                      Consulta de CFOP
-                      <ExternalLink className="h-3.5 w-3.5 opacity-60" />
-                    </a>
                   </div>
                 </AccordionContent>
               </AccordionItem>
@@ -213,6 +202,17 @@ export function MobileNav() {
             >
               Sobre ERP
             </Link>
+
+            <a
+              href={CONSULTAS_URL}
+              target="_blank"
+              rel="noopener"
+              onClick={handleLinkClick}
+              className="text-lg font-medium hover:text-primary transition-colors py-2 inline-flex items-center gap-1.5"
+            >
+              Consultas
+              <ExternalLink className="h-4 w-4 opacity-60" aria-hidden="true" />
+            </a>
 
             {hasBlogPosts && (
               <Link

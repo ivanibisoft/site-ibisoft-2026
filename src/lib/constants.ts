@@ -1,6 +1,9 @@
 export const WHATSAPP_URL =
   'https://wa.me/5541991166264?text=Olá%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20ERP%20da%20ibisoft.'
 
+/** Hub de consultas fiscais — reúne CFOP e, em breve, rejeições de NF-e e CT-e */
+export const CONSULTAS_URL = 'https://consultas.ibisoft.com.br/'
+
 /** Consulta de CFOP — site estático publicado em consultas.ibisoft.com.br/cfop/ (619 códigos + app offline) */
 export const CFOP_URL = 'https://consultas.ibisoft.com.br/cfop/'
 export const CFOP_APP_URL = 'https://consultas.ibisoft.com.br/cfop/app/'
