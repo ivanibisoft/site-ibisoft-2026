@@ -14,7 +14,7 @@ import { useLocation } from 'react-router-dom'
  *  - Rotas de administração não entram no índice e não recebem canonical.
  *  - Query string nunca entra no canonical: filtros e parâmetros de campanha não
  *    criam uma página nova.
- *  - A barra final é sempre removida, exceto na home.
+ *  - A URL canônica é idêntica à declarada no sitemap.xml: sem barra final, exceto a home.
  */
 
 const CANONICAL_ORIGIN = 'https://www.ibisoft.com.br'
@@ -66,7 +66,9 @@ export function useCanonicalUrl() {
       return
     }
 
-    const canonical = `${CANONICAL_ORIGIN}${path === '/' ? '/' : `${path}/`}`
+    // Sem barra final (exceto a home), exatamente como o sitemap.xml declara —
+    // divergência entre canonical e sitemap faz o Google tratar como URLs diferentes.
+    const canonical = `${CANONICAL_ORIGIN}${path}`
 
     ensureLink('canonical').setAttribute('href', canonical)
 
