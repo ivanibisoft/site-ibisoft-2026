@@ -19,18 +19,6 @@ const NotFound = () => {
 
   useEffect(() => {
     console.warn('[404] Rota inexistente:', location.pathname)
-
-    // Uma página que não existe não pode declarar canonical nem entrar no índice:
-    // canonical aqui apontaria para uma URL inexistente e criaria conteúdo fantasma.
-    document.head.querySelectorAll('link[rel="canonical"]').forEach((el) => el.remove())
-
-    let robots = document.head.querySelector<HTMLMetaElement>('meta[name="robots"]')
-    if (!robots) {
-      robots = document.createElement('meta')
-      robots.setAttribute('name', 'robots')
-      document.head.appendChild(robots)
-    }
-    robots.setAttribute('content', 'noindex, follow')
   }, [location.pathname])
 
   return (

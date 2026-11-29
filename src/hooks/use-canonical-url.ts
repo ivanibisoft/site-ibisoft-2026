@@ -22,6 +22,31 @@ const CANONICAL_ORIGIN = 'https://www.ibisoft.com.br'
 /** Rotas que não devem ser indexadas nem receber canonical. */
 const NOINDEX_PREFIXES = ['/admin', '/alterar-senha', '/audiencia', '/saude-clientes']
 
+/**
+ * Rotas que existem de fato. Precisa espelhar src/App.tsx.
+ * Serve para a rota inexistente não receber canonical: um canonical numa URL que não
+ * existe é conteúdo fantasma — foi assim que o Google indexou `ibisoft.com.br/home/`.
+ */
+const STATIC_ROUTES = [
+  '/',
+  '/quero-conhecer',
+  '/contato',
+  '/sobre-erp',
+  '/sobre',
+  '/cases',
+  '/blog',
+  '/duns',
+  '/inpi',
+  '/cnpj',
+  '/privacidade',
+  '/politica-de-privacidade',
+]
+
+const DYNAMIC_ROUTES = [/^\/segmentos\/[^/]+$/, /^\/funcionalidades\/[^/]+$/, /^\/blog\/[^/]+$/]
+
+const routeExists = (path: string): boolean =>
+  STATIC_ROUTES.includes(path) || DYNAMIC_ROUTES.some((re) => re.test(path))
+
 const normalizePath = (pathname: string): string => {
   if (!pathname || pathname === '/') return '/'
   return pathname.replace(/\/+$/, '') || '/'
@@ -63,6 +88,13 @@ export function useCanonicalUrl() {
     if (isPrivate) {
       removeLink('canonical')
       ensureMeta('name', 'robots').setAttribute('content', 'noindex, nofollow')
+      return
+    }
+
+    // Rota inexistente: sem canonical e fora do índice. Não é página, é erro.
+    if (!routeExists(path)) {
+      removeLink('canonical')
+      ensureMeta('name', 'robots').setAttribute('content', 'noindex, follow')
       return
     }
 
