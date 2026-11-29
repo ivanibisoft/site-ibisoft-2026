@@ -14,6 +14,30 @@
   </head>
 
   <body>
+    <!--
+      Canonical de host: o site oficial é www.ibisoft.com.br.
+      O domínio sem www é servido pelo mesmo lugar e responde 200 para qualquer caminho
+      (catch-all da SPA), o que fez o Google indexar endereços que não existem
+      (ex.: /home/). Aqui o visitante e o rastreador são levados para o host oficial,
+      e o host sem www recebe noindex para nunca entrar no índice.
+      Este script roda antes do bundle React — não depende da aplicação carregar.
+    -->
+    <script>
+      ;(function () {
+        var canonicalHost = 'www.ibisoft.com.br'
+        var host = location.hostname
+        if (host !== 'ibisoft.com.br') return
+
+        var meta = document.createElement('meta')
+        meta.setAttribute('name', 'robots')
+        meta.setAttribute('content', 'noindex, follow')
+        document.head.appendChild(meta)
+
+        location.replace(
+          'https://' + canonicalHost + location.pathname + location.search + location.hash,
+        )
+      })()
+    </script>
     <noscript>
       <div
         style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem; color: #0f172a; line-height: 1.6"
@@ -34,6 +58,12 @@
 
           <li><a href="https://www.ibisoft.com.br/quero-conhecer">Falar com especialista</a></li>
         </ul>
+        <p style="margin: 0 0 1rem; font-size: 0.875rem; color: #475569">
+          Se você chegou por um endereço antigo, estes são os endereços atuais:
+          <a href="https://www.ibisoft.com.br/">página inicial</a>,
+          <a href="https://www.ibisoft.com.br/sobre-erp">sobre o ERP</a> e
+          <a href="https://www.ibisoft.com.br/quero-conhecer">falar com especialista</a>.
+        </p>
         <p style="margin: 0; font-size: 0.875rem; color: #475569">
           ibisoft Tecnologia da Informação Ltda — CNPJ 78.761.285/0001-70 — Curitiba / PR — (41)
           3027-2003

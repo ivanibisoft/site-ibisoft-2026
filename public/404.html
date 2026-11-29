@@ -1,0 +1,117 @@
+/* Página 404 real — servida pelo Skip para arquivo estático inexistente em /public. Existe para que
+um endereço que não é página do site não devolva o index da SPA. Não depende de JavaScript: é HTML
+puro, com os atalhos principais. */
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, follow" />
+    <title>Página não encontrada — ibisoft</title>
+    <style>
+      :root {
+        --accent: #1f4e78;
+        --muted: #5b7280;
+        --bg: #f4f6f9;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--bg);
+        color: #1a2733;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+        line-height: 1.55;
+        padding: 24px;
+      }
+      .box {
+        max-width: 34rem;
+        width: 100%;
+        background: #fff;
+        border-radius: 14px;
+        padding: 40px 32px;
+        box-shadow: 0 1px 3px rgba(16, 40, 60, 0.09);
+      }
+      .code {
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--accent);
+      }
+      h1 {
+        font-size: 26px;
+        margin: 10px 0 12px;
+        letter-spacing: -0.02em;
+      }
+      p {
+        color: var(--muted);
+        margin: 0 0 20px;
+        font-size: 15.5px;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 24px;
+      }
+      li {
+        border-bottom: 1px solid #eef2f6;
+      }
+      li:last-child {
+        border-bottom: 0;
+      }
+      a.item {
+        display: block;
+        padding: 11px 2px;
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 15.5px;
+      }
+      a.item:hover {
+        text-decoration: underline;
+      }
+      .foot {
+        font-size: 12.5px;
+        color: #8fa1ae;
+        border-top: 1px solid #eef2f6;
+        padding-top: 16px;
+      }
+      .foot a {
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="box">
+      <div class="code">Erro 404</div>
+      <h1>Esta página não existe (ou mudou de endereço)</h1>
+      <p>
+        O endereço que você abriu não corresponde a nenhuma página do site da ibisoft. Estes são os
+        caminhos principais:
+      </p>
+      <ul>
+        <li><a class="item" href="https://www.ibisoft.com.br/">Página inicial</a></li>
+        <li><a class="item" href="https://www.ibisoft.com.br/sobre-erp">Sobre o ERP</a></li>
+        <li><a class="item" href="https://www.ibisoft.com.br/cases">Cases de sucesso</a></li>
+        <li>
+          <a class="item" href="https://consultas.ibisoft.com.br/">Consultas fiscais (CFOP)</a>
+        </li>
+        <li>
+          <a class="item" href="https://www.ibisoft.com.br/quero-conhecer"
+            >Falar com especialista</a
+          >
+        </li>
+      </ul>
+      <div class="foot">
+        ibisoft Tecnologia da Informação Ltda — CNPJ 78.761.285/0001-70 — Curitiba / PR —
+        <a href="https://www.ibisoft.com.br/">www.ibisoft.com.br</a>
+      </div>
+    </main>
+  </body>
+</html>
