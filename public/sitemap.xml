@@ -37,6 +37,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.ibisoft.com.br/blog/ibs_cbs_cronograma_aliquotas_obrigacoes</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.ibisoft.com.br/duns</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>yearly</changefreq>
