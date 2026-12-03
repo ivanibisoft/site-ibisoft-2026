@@ -17,8 +17,17 @@
       branco chapado) continua no projeto mas nao e mais referenciado; declarar o
       SVG aqui faz o navegador usa-lo no lugar dele.
     -->
-    <link rel="icon" type="image/png" sizes="32x32" href="https://consultas.ibisoft.com.br/cfop/icones/favicon-32.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="https://consultas.ibisoft.com.br/cfop/icones/favicon-180.png" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="https://consultas.ibisoft.com.br/cfop/icones/favicon-32.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="https://consultas.ibisoft.com.br/cfop/icones/favicon-180.png"
+    />
     <meta property="og:image" content="/og-image.png" />
     <meta
       name="keywords"
@@ -36,24 +45,32 @@
       Este script roda antes do bundle React — não depende da aplicação carregar.
     -->
     <script>
-      ;(function () {
-        var canonicalHost = 'www.ibisoft.com.br'
-        var host = location.hostname
-        if (host !== 'ibisoft.com.br') return
+      (function () {
+        var canonicalHost = "www.ibisoft.com.br";
+        var host = location.hostname;
+        if (host !== "ibisoft.com.br") return;
 
-        var meta = document.createElement('meta')
-        meta.setAttribute('name', 'robots')
-        meta.setAttribute('content', 'noindex, follow')
-        document.head.appendChild(meta)
+        var meta = document.createElement("meta");
+        meta.setAttribute("name", "robots");
+        meta.setAttribute("content", "noindex, follow");
+        document.head.appendChild(meta);
 
         location.replace(
-          'https://' + canonicalHost + location.pathname + location.search + location.hash,
-        )
-      })()
+          "https://" + canonicalHost + location.pathname + location.search + location.hash,
+        );
+      })();
     </script>
     <noscript>
       <div
-        style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem; color: #0f172a; line-height: 1.6"
+        style="
+          font-family:
+            -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Arial, sans-serif;
+          max-width: 44rem;
+          margin: 0 auto;
+          padding: 2rem 1.25rem;
+          color: #0f172a;
+          line-height: 1.6;
+        "
       >
         <h1 style="font-size: 1.5rem; margin: 0 0 0.75rem">ibisoft Tecnologia da Informação</h1>
         <p style="margin: 0 0 1rem">
