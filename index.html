@@ -10,28 +10,15 @@
     />
     <meta name="author" content="Skip (https://goskip.dev)" />
     <!--
-      Favicon da marca com fundo transparente.
-      O public/favicon.ico antigo tem o fundo branco chapado e é o que aparecia
-      como quadrado branco na aba. Declarar o PNG aqui faz o navegador usá-lo em
-      vez do .ico. As imagens ficam no host de consultas fiscais, que já as serve.
+      Favicon da marca, com fundo transparente e margem (a marca nao encosta na
+      borda, por isso o recorte circular da aba nao corta mais o desenho).
+      O arquivo public/favicon-ibisoft.svg vive DENTRO deste projeto — o site nao
+      depende de imagem em outro dominio. O public/favicon.ico antigo (fundo
+      branco chapado) continua no projeto mas nao e mais referenciado; declarar o
+      SVG aqui faz o navegador usa-lo no lugar dele.
     -->
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="https://consultas.ibisoft.com.br/cfop/icones/favicon-32.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="192x192"
-      href="https://consultas.ibisoft.com.br/cfop/icones/favicon-192.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="180x180"
-      href="https://consultas.ibisoft.com.br/cfop/icones/favicon-180.png"
-    />
+    <link rel="icon" type="image/svg+xml" href="/favicon-ibisoft.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon-ibisoft.svg" />
     <meta property="og:image" content="/og-image.png" />
     <meta
       name="keywords"
