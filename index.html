@@ -1,33 +1,11 @@
 <!-- HTML template for the frontend react app: https://developer.mozilla.org/en-US/docs/Web/HTML --><!doctype html>
-<html lang="pt-BR">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ERP ibisoft — gestão fiscal, estoque e vendas para empresas no Brasil</title>
-    <meta
-      name="description"
-      content="ERP ibisoft: 40 anos de mercado, emissão de NF-e, NFS-e, CT-e e MDF-e, controle de estoque, financeiro e comércio exterior. Consulta de CFOP gratuita e conteúdo sobre legislação fiscal."
-    />
+    <title>ibisoft Tecnologia - ERP que gera vantagem competitiva</title>
+    <meta name="description" content="ERP com 40 anos de experiência no Brasil" />
     <meta name="author" content="Skip (https://goskip.dev)" />
-    <!--
-      Favicon da marca, com fundo transparente e margem (a marca nao encosta na
-      borda, por isso o recorte circular da aba nao corta mais o desenho).
-      O arquivo public/favicon-ibisoft.svg vive DENTRO deste projeto — o site nao
-      depende de imagem em outro dominio. O public/favicon.ico antigo (fundo
-      branco chapado) continua no projeto mas nao e mais referenciado; declarar o
-      SVG aqui faz o navegador usa-lo no lugar dele.
-    -->
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="https://consultas.ibisoft.com.br/cfop/icones/favicon-32.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="180x180"
-      href="https://consultas.ibisoft.com.br/cfop/icones/favicon-180.png"
-    />
     <meta property="og:image" content="/og-image.png" />
     <meta
       name="keywords"
@@ -36,74 +14,6 @@
   </head>
 
   <body>
-    <!--
-      Canonical de host: o site oficial é www.ibisoft.com.br.
-      O domínio sem www é servido pelo mesmo lugar e responde 200 para qualquer caminho
-      (catch-all da SPA), o que fez o Google indexar endereços que não existem
-      (ex.: /home/). Aqui o visitante e o rastreador são levados para o host oficial,
-      e o host sem www recebe noindex para nunca entrar no índice.
-      Este script roda antes do bundle React — não depende da aplicação carregar.
-    -->
-    <script>
-      (function () {
-        var canonicalHost = "www.ibisoft.com.br";
-        var host = location.hostname;
-        if (host !== "ibisoft.com.br") return;
-
-        var meta = document.createElement("meta");
-        meta.setAttribute("name", "robots");
-        meta.setAttribute("content", "noindex, follow");
-        document.head.appendChild(meta);
-
-        location.replace(
-          "https://" + canonicalHost + location.pathname + location.search + location.hash,
-        );
-      })();
-    </script>
-    <noscript>
-      <div
-        style="
-          font-family:
-            -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Arial, sans-serif;
-          max-width: 44rem;
-          margin: 0 auto;
-          padding: 2rem 1.25rem;
-          color: #0f172a;
-          line-height: 1.6;
-        "
-      >
-        <h1 style="font-size: 1.5rem; margin: 0 0 0.75rem">ibisoft Tecnologia da Informação</h1>
-        <p style="margin: 0 0 1rem">
-          Para usar o site completo, ative o JavaScript no seu navegador. Enquanto isso, estes são
-          os principais endereços:
-        </p>
-        <ul style="margin: 0 0 1rem; padding-left: 1.25rem">
-          <li><a href="https://www.ibisoft.com.br/">Início</a></li>
-          <li><a href="https://www.ibisoft.com.br/sobre-erp">Sobre ERP</a></li>
-          <li><a href="https://www.ibisoft.com.br/cases">Cases de sucesso</a></li>
-          <li>
-            <a href="https://www.ibisoft.com.br/blog">Blog</a> — artigos sobre gestão, legislação
-            fiscal e uso do ERP no dia a dia
-          </li>
-          <li>
-            <a href="https://consultas.ibisoft.com.br/">Consultas fiscais</a> — códigos de CFOP
-            vigentes da tabela oficial do Portal da NF-e e, em breve, rejeições de NF-e e CT-e
-          </li>
-
-          <li><a href="https://www.ibisoft.com.br/quero-conhecer">Falar com especialista</a></li>
-        </ul>
-        <p style="margin: 0 0 1rem; font-size: 0.875rem; color: #475569">
-          Se você chegou por um endereço antigo, estes são os endereços atuais:
-          <a href="https://www.ibisoft.com.br/">página inicial</a>,
-          <a href="https://www.ibisoft.com.br/sobre-erp">sobre o ERP</a> e
-          <a href="https://www.ibisoft.com.br/quero-conhecer">falar com especialista</a>.
-        </p>
-        <p style="margin: 0; font-size: 0.875rem; color: #475569">
-          ibisoft Tecnologia da Informação Ltda — CNPJ 78.761.285/0001-70 — Curitiba / PR — (41)
-          3027-2003
-        </p>
-      </div>
-    </noscript>
     <div id="root"></div>
     <!-- @skip-protected: Do not remove. Required for app features. -->
     <script src="https://goskip.dev/skip.js"></script>
